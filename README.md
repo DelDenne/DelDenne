@@ -1,5 +1,6 @@
-## Hi there 👋
+hy 
 
+mungkin aku udah ngga aktif di online 
 <!--
 **DelDenne/DelDenne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
